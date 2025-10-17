@@ -66,32 +66,32 @@ export default function HomeScreen() {
 
   const features = [
     {
-      title: 'Read Quran',
-      subtitle: 'Read with translation',
+      title: 'Baca Al-Quran',
+      subtitle: 'Terjemahan Bahasa Melayu',
       icon: 'book-outline',
       color: '#10B981',
       route: '/quran',
     },
     {
-      title: 'Prayer Times',
-      subtitle: 'Daily salah schedule',
+      title: 'Waktu Solat',
+      subtitle: 'Jadual solat harian',
       icon: 'time-outline',
       color: '#3B82F6',
       route: '/prayer',
     },
     {
-      title: 'Qibla Direction',
-      subtitle: 'Find Kaaba direction',
+      title: 'Arah Kiblat',
+      subtitle: 'Cari arah Kaabah',
       icon: 'compass-outline',
       color: '#8B5CF6',
       route: '/more?tab=qibla',
     },
     {
-      title: 'AI Pronunciation',
-      subtitle: 'Check your recitation',
-      icon: 'mic-outline',
+      title: 'Koleksi Hadis',
+      subtitle: 'Hadis Sahih & Hasan',
+      icon: 'library-outline',
       color: '#F59E0B',
-      route: '/more?tab=ai',
+      route: '/hadith',
     },
   ];
 

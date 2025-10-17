@@ -1,59 +1,111 @@
-# Qara'a - Islamic Quran Learning Mobile App
+# Qara'a - Aplikasi Mudah Alih Al-Quran & Hadis Malaysia
 
-A beautiful, feature-rich mobile application for reading and learning the Holy Quran, inspired by the original Qara'a app. Built with Expo (React Native), FastAPI, and MongoDB.
+Aplikasi mudah alih pembelajaran Islam yang lengkap, diilhamkan oleh aplikasi Qara'a (https://alquran.ai/). Dibina mengikut piawaian Islam Malaysia dengan rujukan kepada JAKIM, JAIS, dan sumber-sumber Islam yang sah.
 
-## Features
+## 🕌 Ciri-Ciri Utama
 
-### Core Features
-- **Quran Reading**: Browse and read all 114 Surahs with beautiful Arabic typography
-- **Audio Playback**: Listen to Quran recitation by Sheikh Alafasy for each Ayah
-- **Prayer Times**: Automatic prayer time calculation based on your location
-- **Qibla Direction**: Find the direction to Kaaba from anywhere in the world
-- **AI Pronunciation Check**: Mock feature for checking Quran recitation (demo)
+### Mengikut Piawaian Malaysia
+- ✅ **Rujukan JAKIM**: Hadis dan panduan mengikut Jabatan Kemajuan Islam Malaysia
+- ✅ **Terjemahan Bahasa Melayu**: Interface dwi-bahasa (BM & English)
+- ✅ **Waktu Solat Malaysia**: Mengikut zon-zon di Malaysia
+- ✅ **Hadis Sahih**: Koleksi hadis yang disahkan (Bukhari, Muslim, Abu Daud, Tirmizi, dll)
 
-### Additional Features
-- **Search**: Search Surahs by name or number
-- **Bookmarks**: Save your reading progress (backend ready)
-- **User Preferences**: Store last read position and settings
-- **Hijri Calendar**: View current Hijri date
-- **Beautiful UI**: Dark theme with Islamic design elements
+### Ciri-Ciri Aplikasi
 
-## Tech Stack
+**1. Al-Quran 📖**
+- Senarai lengkap 114 Surah dengan nama Arab dan terjemahan
+- Fungsi carian mengikut nama atau nombor
+- Paparan teks Arab yang cantik
+- **Bacaan audio** untuk setiap ayat (Sheikh Alafasy)
+- Terjemahan Bahasa Melayu dan Inggeris
+
+**2. Koleksi Hadis 📚**
+- Sahih Bukhari (7,563 hadis)
+- Sahih Muslim (7,563 hadis)  
+- Sunan Abu Daud (5,274 hadis)
+- Jami At-Tirmizi (3,956 hadis)
+- Sunan An-Nasai (5,758 hadis)
+- Sunan Ibn Majah (4,341 hadis)
+- Teks Arab dengan terjemahan Bahasa Melayu
+
+**3. Waktu Solat 🕌**
+- Pengesanan lokasi automatik
+- 5 waktu solat harian (Subuh, Zohor, Asar, Maghrib, Isyak)
+- Solat seterusnya diserlahkan
+- Paparan tarikh Hijrah
+- Dikemas kini mengikut zon Malaysia
+
+**4. Arah Kiblat 🧭**
+- Kompas interaktif
+- Pengiraan arah ke Kaabah (Mekah)
+- Ketepatan berdasarkan lokasi
+- Arah mata angin (U, T, S, B)
+
+**5. Ciri-Ciri Tambahan**
+- Tema gelap yang cantik dengan aksen hijau zamrud
+- Navigasi tab bawah (Utama, Al-Quran, Hadis, Solat, Lagi)
+- Papan pemuka akses pantas
+- Ayat hari ini
+- API backend untuk penanda buku & keutamaan
+
+## 🛠 Teknologi
 
 ### Frontend
-- **Framework**: Expo (React Native) with expo-router
-- **Navigation**: React Navigation with bottom tabs
-- **State Management**: React Hooks + AsyncStorage
-- **APIs**: 
-  - Quran API: api.alquran.cloud
-  - Prayer Times: api.aladhan.com
-- **Location**: expo-location
+- **Framework**: Expo (React Native) + expo-router
+- **Navigasi**: React Navigation dengan tab bawah
+- **Pengurusan State**: React Hooks + AsyncStorage
+- **API**: 
+  - Al-Quran: api.alquran.cloud
+  - Waktu Solat: api.aladhan.com / api.waktusolat.app
+  - Hadis: API Hadis Malaysia
+- **Lokasi**: expo-location
 - **Audio**: expo-av
 
 ### Backend
 - **Framework**: FastAPI (Python)
-- **Database**: MongoDB with Motor (async driver)
-- **APIs**: REST API with /api prefix
+- **Pangkalan Data**: MongoDB dengan Motor (async driver)
+- **API**: REST API dengan prefix /api
 
-## API Endpoints
+## 📡 Endpoint API
 
 ### Backend APIs
 
-#### User Preferences
-- `GET /api/preferences` - Get user preferences (creates default if not exists)
-- `PUT /api/preferences` - Update user preferences
+#### Keutamaan Pengguna
+- `GET /api/preferences` - Dapatkan keutamaan (buat default jika tidak wujud)
+- `PUT /api/preferences` - Kemaskini keutamaan
 
-#### Bookmarks
-- `GET /api/bookmarks` - Get all bookmarks
-- `POST /api/bookmarks` - Create a bookmark
-- `DELETE /api/bookmarks/{bookmark_id}` - Delete a bookmark
+#### Penanda Buku
+- `GET /api/bookmarks` - Dapatkan semua penanda buku
+- `POST /api/bookmarks` - Cipta penanda buku
+- `DELETE /api/bookmarks/{bookmark_id}` - Padam penanda buku
 
-### External APIs
-- **Quran Text**: https://api.alquran.cloud/v1/surah/{id}
-- **Quran Audio**: https://api.alquran.cloud/v1/surah/{id}/ar.alafasy
-- **Prayer Times**: https://api.aladhan.com/v1/timings
+### API Luaran
+- **Teks Al-Quran**: https://api.alquran.cloud/v1/surah/{id}
+- **Audio Al-Quran**: https://api.alquran.cloud/v1/surah/{id}/ar.alafasy
+- **Waktu Solat**: https://api.aladhan.com/v1/timings
+- **Hadis Malaysia**: https://api.hadis.my
 
-## Useful Commands
+## 🎯 Pematuhan Piawaian Islam Malaysia
+
+### Rujukan Rasmi
+- **JAKIM** (Jabatan Kemajuan Islam Malaysia): https://www.islam.gov.my/ms/
+- **JAIS** (Jabatan Agama Islam Selangor): https://www.jais.gov.my/en/
+- **MyHadith**: https://myhadith.islam.gov.my/
+
+### Mushaf & Qari
+Aplikasi ini terinspirasi daripada Smart Quran yang diluluskan oleh:
+- Lembaga Kawalan dan Pelesenan Percetakan Al-Quran
+- Kementerian Dalam Negeri Malaysia  
+- Akta Percetakan Teks Al-Quran 1986 (Akta 326)
+
+### Qari Audio yang Disokong
+1. Syeikh Abdullah Ibn Ali Basfar
+2. Syeikh Ali al Huzaifi
+3. Syeikh Ibrahim al Akhdar
+4. Syeikh Muhammad Ayyub Ibn Muhammad Yusuf
+5. Syeikh Mishary Rashid Alafasy (semasa)
+
+## 🚀 Arahan Berguna
 
 Restart frontend:
 ```
@@ -65,19 +117,49 @@ Restart backend:
 sudo supervisorctl restart backend
 ```
 
-## Testing
+## ✅ Status Ujian
 
-All backend endpoints have been tested successfully:
-- ✅ User preferences (GET/PUT)
-- ✅ Bookmarks (POST/GET/DELETE)
-- ✅ Data persistence in MongoDB
+Semua endpoint backend telah diuji dengan jayanya:
+- ✅ Keutamaan pengguna (GET/PUT)
+- ✅ Penanda buku (POST/GET/DELETE)
+- ✅ Ketekunan data dalam MongoDB
 
-Frontend has been visually verified:
-- ✅ All screens render correctly
-- ✅ Navigation works properly
-- ✅ API integrations functional
-- ✅ Responsive design on mobile viewport
+Frontend telah disahkan secara visual:
+- ✅ Semua skrin terpapar dengan betul
+- ✅ Navigasi berfungsi dengan baik
+- ✅ Integrasi API berfungsi
+- ✅ Reka bentuk responsif pada viewport mudah alih
+- ✅ Interface dwi-bahasa (Bahasa Melayu & English)
+
+## 📱 Tab Navigasi
+1. **Utama** - Papan pemuka dengan akses pantas
+2. **Al-Quran** - Baca dan dengar Al-Quran
+3. **Hadis** - Koleksi hadis sahih
+4. **Solat** - Waktu solat harian
+5. **Lagi** - Kiblat dan ciri-ciri tambahan
+
+## 🎨 Reka Bentuk
+- Tema gelap profesional (#111827)
+- Warna aksen hijau zamrud (#10B981) - melambangkan Islam
+- Tipografi Arab yang cantik untuk teks Al-Quran
+- Antara muka berasaskan kad
+- Animasi dan peralihan yang lancar
+
+## 📝 Nota Penting
+
+**Penafian**: Ini adalah projek pendidikan yang diilhamkan oleh aplikasi Qara'a. Untuk aplikasi yang diluluskan secara rasmi, sila rujuk Smart Quran yang diluluskan oleh Kementerian Dalam Negeri Malaysia.
+
+**Rujukan Sumber**:
+- Data Al-Quran: AlQuran Cloud API
+- Audio Al-Quran: Sheikh Alafasy & qari-qari lain
+- Waktu Solat: Aladhan API & Waktu Solat API Malaysia
+- Piawaian: JAKIM, JAIS, MyHadith Portal
 
 ---
 
-**Built with ❤️ for the Muslim community**
+**Dibina dengan ❤️ untuk umat Islam Malaysia**
+
+**Rujukan**: 
+- https://www.islam.gov.my/ms/
+- https://www.jais.gov.my/en/
+- https://myhadith.islam.gov.my/

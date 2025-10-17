@@ -154,11 +154,11 @@ export default function HomeScreen() {
         <View style={styles.verseCard}>
           <View style={styles.verseHeader}>
             <Ionicons name="star" size={20} color="#F59E0B" />
-            <Text style={styles.verseLabel}>Verse of the Day</Text>
+            <Text style={styles.verseLabel}>Ayat Hari Ini</Text>
           </View>
           <Text style={styles.verseArabic}>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</Text>
           <Text style={styles.verseTranslation}>
-            In the name of Allah, the Entirely Merciful, the Especially Merciful.
+            Dengan nama Allah Yang Maha Pemurah, lagi Maha Mengasihani.
           </Text>
           <Text style={styles.verseReference}>Al-Fatihah 1:1</Text>
         </View>

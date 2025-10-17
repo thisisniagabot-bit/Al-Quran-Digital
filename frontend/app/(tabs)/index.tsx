@@ -129,7 +129,7 @@ export default function HomeScreen() {
 
         {/* Quick Access Features */}
         <View style={styles.featuresSection}>
-          <Text style={styles.sectionTitle}>Quick Access</Text>
+          <Text style={styles.sectionTitle}>Akses Pantas</Text>
           <View style={styles.featuresGrid}>
             {features.map((feature, index) => (
               <TouchableOpacity

@@ -107,27 +107,33 @@ user_problem_statement: "Build a Qara'a clone mobile app with Quran reading (wit
 backend:
   - task: "API endpoints for bookmarks"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Created bookmark CRUD endpoints (create, get, delete) for users to save their reading progress"
+      - working: true
+        agent: "testing"
+        comment: "All bookmark endpoints tested successfully: POST /api/bookmarks (creates bookmark with Al-Fatihah surah 1 ayah 5), GET /api/bookmarks (retrieves all user bookmarks), DELETE /api/bookmarks/{id} (deletes specific bookmark). Data persistence verified in MongoDB. All endpoints return proper status codes and response formats."
       
   - task: "API endpoints for user preferences"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Created user preferences endpoints (get, update) for storing last read position, prayer notifications, and location"
+      - working: true
+        agent: "testing"
+        comment: "All preference endpoints tested successfully: GET /api/preferences (creates default preferences if not exists, returns user preferences), PUT /api/preferences (updates last_read_surah=2, last_read_ayah=10, location='Mecca, Saudi Arabia'). Data persistence verified in MongoDB. All endpoints return proper status codes and response formats."
 
 frontend:
   - task: "Home screen with dashboard"
